@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual Environment
+.venv/
+
+# VS Code
+.vscode/
+
+# Streamlit
+.streamlit/
+
+# Local data
+uploads/
+repos/
+output/
+
+# OS files
+Thumbs.db
+.DS_Store
